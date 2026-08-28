@@ -1,0 +1,9 @@
+{
+  "name": "RMTV Platform",
+  "short_name": "RMTV",
+  "start_url": "/web/index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": []
+}

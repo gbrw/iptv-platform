@@ -1,0 +1,19 @@
+{
+  "name": "iptv-platform",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "build": "node -e \"console.log(\\\"No build step required\\\")\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/gbrw/iptv-platform"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
